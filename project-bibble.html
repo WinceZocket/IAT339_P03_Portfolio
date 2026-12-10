@@ -17,8 +17,6 @@
           <ul class="nav-list">
             <li><a href="index.html#work" aria-current="true">Work</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="styleguide.html">Style guide</a></li>
-            <li><a href="citations.html">Citations</a></li>
           </ul>
         </nav>
       </div>
@@ -37,6 +35,13 @@
         </dl>
       </section>
 
+      <section class="section wrap" aria-labelledby="summary-title">
+        <h2 class="ruler" id="summary-title">Summary</h2>
+        <div class="analysis">
+          <p>Bibble’s Great Escape is a team redesign of the game Ant Lion into a side-scrolling runner, made for IAT 312 in about two weeks. As level designer on a team of four, I shaped obstacle layouts around one visible rule: three hearts, and each lost heart brings the enemy closer. The project is at prototype stage, with a game design document and a playtesting report.</p>
+        </div>
+      </section>
+
       <section class="section wrap" aria-labelledby="analysis-title">
         <h2 class="ruler" id="analysis-title">Process analysis</h2>
         <div class="analysis">
@@ -44,31 +49,43 @@
           <li>
             <div>
               <h3>Problem</h3>
-              <p>Our brief was to redesign Ant Lion, an older Flash and Unity game. We started by playing the original and listing what the player does, what the game tells them, and what happens when they fail. The rules were spread across several systems, so we could not say in one sentence what the game was about.</p>
+              <p>Our brief was to redesign Ant Lion, an older Flash and Unity game. Its rules were spread across several systems, so I could not say in one sentence what the game was about.</p>
             </div>
           </li>
           <li>
             <div>
               <h3>Direction</h3>
-              <p>We reworked it into a side-scrolling runner in which Bibble is fleeing a predator. Boiling the premise down to “run, don't get caught” gave the team one test for every idea: does it make the chase easier to read or more tense?</p>
+              <p>I helped rework it into a side-scrolling runner in which Bibble flees a predator, first sketched as a storyboard (<a href="#fig-1">Fig. 1</a>). “Run, don't get caught” gave us one test for every idea: does it make the chase easier to read or more tense?</p>
             </div>
           </li>
           <li>
             <div>
-              <h3>Iteration</h3>
-              <p>Our first fail states were the weak point. “Lose all three lives” and “get caught by the predator” were separate endings, and players could not tell them apart, therefore, we merged them. The player has three hearts, each lost heart brings the enemy closer, and losing the third means the enemy catches Bibble. Danger is now visible on screen instead of hidden in a corner. As level designer, I used that rule to shape layouts: obstacles have to be readable early, because every mistake has a visible cost.</p>
+              <h3>Challenge: time</h3>
+              <p>We had about two weeks to build a playable game while I worked on other assignments. The team worked well together, so the difficulty was logistics: scheduling meetings around everyone’s coursework.</p>
             </div>
           </li>
           <li>
             <div>
-              <h3>Audience</h3>
-              <p>We also revisited who we were designing for. Our first framing used achiever and explorer player types. We added people in their twenties who are engaged in meme culture, which favours short runs and failure that is obvious at a glance.</p>
+              <h3>Challenge: learning Unity</h3>
+              <p>We were still getting the hang of Unity, so bugs kept appearing. The programmers had to figure things out as they went.</p>
             </div>
           </li>
           <li>
             <div>
-              <h3>Where it stands</h3>
-              <p>The project is now in the prototype phase: a first playable and a refined game design document with a playtesting report. It shows how I work. I reduce a messy problem to one rule, test every decision against it, and change the design when the evidence says it is not working.</p>
+              <h3>Challenge: design and story</h3>
+              <p>Our first fail states, “lose all three lives” and “get caught by the predator,” were separate endings players could not tell apart. We merged them into three hearts, where each lost heart brings the enemy closer (<a href="#fig-2">Fig. 2</a>). We also widened our audience to include people in their twenties engaged in meme culture.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Challenge: playthrough length</h3>
+              <p>As level designer, I did not know how long a playthrough should last. I drew the first layouts by hand (<a href="#fig-3">Fig. 3</a>), we playtested, and I scaled maps up or down. I rescaled several times, because each playtest showed me what to change.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Outcome</h3>
+              <p>The project is at prototype stage, with a refined storyboard (<a href="#fig-4">Fig. 4</a>), game design document and playtesting report. I learned that playtesting, not planning, settles scale, and that one clear rule keeps a small team on a short deadline aligned.</p>
             </div>
           </li>
         </ol>
@@ -77,24 +94,43 @@
 
       <section class="section wrap" aria-labelledby="artifacts-title">
         <h2 class="ruler" id="artifacts-title">Artifacts</h2>
-        <figure>
-          <div class="figure-frame">
-            <img src="img/bibble-fail-states.svg" width="800" height="400" alt="Diagram. Before: lives reaching zero and being caught by the predator are two separate game-over endings. After: three hearts, and each lost heart moves the enemy closer to Bibble; the third lost heart means the enemy catches Bibble.">
-          </div>
-          <figcaption>Fig. 1: Merging two fail states into one visible rule.</figcaption>
-        </figure>
+        <div class="stack">
+          <figure id="fig-1">
+            <div class="figure-frame"><a href="img/bibble-storyboard-first.jpg"><img src="img/bibble-storyboard-first.jpg" width="2400" height="1247" alt="First storyboard for Bibble&#x27;s Great Escape in thirteen frames, drawn with simple stick figures: title screen, instructions, a short intro where Bibble finds a jar of honey and angers the bees, gameplay with a health bar along the top, hitting an obstacle, falling off the course, the lose screen, the end of the map and the win screen."></a></div>
+            <figcaption><strong>Fig. 1:</strong> First storyboard, kept low fidelity so critique stayed on the mechanics. Health is a bar at the top of the screen. <a href="img/bibble-storyboard-first.jpg">View full size</a></figcaption>
+          </figure>
+          <figure id="fig-2">
+            <div class="figure-frame"><a href="img/bibble-fail-states.svg"><img src="img/bibble-fail-states.svg" width="800" height="400" alt="Diagram. Before: lives reaching zero and being caught by the predator are two separate game-over endings. After: three hearts, and each lost heart moves the enemy closer to Bibble; the third lost heart means the enemy catches Bibble."></a></div>
+            <figcaption><strong>Fig. 2:</strong> Merging two fail states into one visible rule. <a href="img/bibble-fail-states.svg">View full size</a></figcaption>
+          </figure>
+          <figure id="fig-3">
+            <div class="figure-frame"><a href="img/bibble-level-sketch.jpg"><img src="img/bibble-level-sketch.jpg" width="1200" height="1024" alt="Pencil sketch of a side-scrolling level drawn across three horizontal strips. Short dark bars are floating platforms, hatched blocks are floor and ground, and small spiky shapes are obstacles. A key at the top labels platforms, floor or ground, and obstacles."></a></div>
+            <figcaption><strong>Fig. 3:</strong> My first hand-drawn level layout, with a key for platforms, floor and obstacles. <a href="img/bibble-level-sketch.jpg">View full size</a></figcaption>
+          </figure>
+          <figure id="fig-4">
+            <div class="figure-frame"><a href="img/bibble-storyboard-final.jpg"><img src="img/bibble-storyboard-final.jpg" width="2400" height="1200" alt="Refined storyboard for Bibble&#x27;s Great Escape in pixel art, in fourteen frames: title screen, instructions, intro with bees chasing Bibble, gameplay with three hearts and a coin counter, obstacles, power-ups, losing and winning screens, a scoreboard, a rainy second level and the lotus flower home."></a></div>
+            <figcaption><strong>Fig. 4:</strong> Refined storyboard in pixel art. The health bar from Fig. 1 became three hearts. <a href="img/bibble-storyboard-final.jpg">View full size</a></figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="section wrap" aria-label="Next project">
         <div class="btn-row">
           <a class="btn btn--ghost" href="index.html#work">All work</a>
-          <a class="btn" href="project-cinnamunch.html">Next: CinnaMunch</a>
+          <a class="btn" href="project-colosseum.html">Next: Colosseum Chaos</a>
         </div>
       </section>
     </main>
     <footer class="site-footer">
       <div class="wrap">
         <p>Kizito Anozie · Game design and public health</p>
+        <nav aria-label="Footer">
+          <ul class="nav-list">
+            <li><a href="styleguide.html">Style guide</a></li>
+            <li><a href="citations.html">Citations</a></li>
+            <li><a href="https://github.com/WinceZocket/IAT339_P03_Portfolio">GitHub repo</a></li>
+          </ul>
+        </nav>
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>

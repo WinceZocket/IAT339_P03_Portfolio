@@ -17,8 +17,6 @@
           <ul class="nav-list">
             <li><a href="index.html#work">Work</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="styleguide.html" aria-current="page">Style guide</a></li>
-            <li><a href="citations.html">Citations</a></li>
           </ul>
         </nav>
       </div>
@@ -271,15 +269,31 @@
         <div class="theme-game">
           <ol class="steps">
             <li><div><h3>Problem</h3><p>Numbered steps give each process analysis the same shape, and the number takes the section’s signal colour.</p></div></li>
-            <li><div><h3>Iteration</h3><p>Each step is a short paragraph, so the whole analysis can be scanned in seconds.</p></div></li>
+            <li><div><h3>Challenge: scale</h3><p>Challenges get their own steps, named “Challenge:” plus the topic, so a reader can see where the team or the project struggled. Each step is a short paragraph.</p></div></li>
           </ol>
         </div>
 
-        <h3 style="margin-top: var(--s5);">Figure with caption</h3>
-        <figure>
-          <div class="figure-frame"><img src="img/bibble-fail-states.svg" width="800" height="400" alt="Sample figure: a diagram of merging two fail states into one."></div>
-          <figcaption>Fig. 1: Captions use the mono voice and always say what changed.</figcaption>
+        <h3 style="margin-top: var(--s5);">Figure with caption and cross-reference</h3>
+        <p>In the text, a figure is named by a link, like the one in this sentence: the diagram is shown in <a href="#sg-fig-1">Fig. 1</a>. The link jumps to the figure and outlines it, so the reader can see which one the text means.</p>
+        <figure id="sg-fig-1">
+          <div class="figure-frame"><a href="img/bibble-fail-states.svg"><img src="img/bibble-fail-states.svg" width="800" height="400" alt="Sample figure: a diagram of merging two fail states into one."></a></div>
+          <figcaption><strong>Fig. 1:</strong> Captions use the mono voice, always say what changed, and link to a full-size image. <a href="img/bibble-fail-states.svg">View full size</a></figcaption>
         </figure>
+        <p class="mono" style="margin-top: var(--s2);">figure:target, figcaption strong, .steps a[href^="#fig-"]</p>
+
+        <h3 style="margin-top: var(--s5);">Summary block</h3>
+        <p>Each project page opens with a short summary, set apart from the process analysis, so a reader gets the project in under a minute.</p>
+        <div class="analysis"><p>A summary names the project, the course it was made for, my role and where the project stands.</p></div>
+
+        <h3 style="margin-top: var(--s5);">Reference list</h3>
+        <ul class="cite-list">
+          <li>Author. (n.d.). <em>Title of the source</em>. <a href="citations.html">https://example.com</a></li>
+          <li>Hanging indent: the first line sits flush left and following lines are indented, and long web addresses wrap instead of causing sideways scroll.</li>
+        </ul>
+        <p class="mono" style="margin-top: var(--s2);">.cite-list</p>
+
+        <h3 style="margin-top: var(--s5);">Footer navigation</h3>
+        <p>The header holds the main sections (Work and About). The footer holds the reference links: Style guide, Citations and the GitHub repository. These use the same uppercase mono links as the header, with the current page marked by <code>aria-current</code>.</p>
 
         <h3 style="margin-top: var(--s5);">Bio block</h3>
         <div class="bio"><p>I’m Kizito Anozie, a fifth-year Health Sciences student at SFU in the Public Health and Data pathway, and a game designer in training. The two fields ask the same question: how does a well-built system change what people do? In games, I design levels and mechanics that teach through feedback. In health, I work with data to understand patterns. I build clean, responsive interfaces to show that thinking, and I’m exploring veterinary medicine because I love animals.</p></div>
@@ -290,7 +304,7 @@
         <ul>
           <li>Text meets WCAG AA contrast. Signal colours are never the only way information is shown: tags and labels always carry words.</li>
           <li>Every page has a skip link, one h1, ordered headings, landmarks and a visible focus ring.</li>
-          <li>Layouts wrap on their own and are tested from 360px to desktop widths with no sideways scroll.</li>
+          <li>Layouts wrap on their own and are tested from 360px to desktop widths with no sideways scroll. On phones, links and buttons are at least 44px tall so they are easy to tap.</li>
           <li>Motion is limited to short colour transitions, and smooth scrolling turns off for visitors who prefer reduced motion.</li>
         </ul>
       </section>
@@ -302,18 +316,27 @@
           <a class="btn btn--ghost" href="index.html">Landing</a>
           <a class="btn btn--ghost" href="about.html">About and bio</a>
           <a class="btn btn--ghost" href="project-bibble.html">Process analysis: Bibble’s Great Escape</a>
+          <a class="btn btn--ghost" href="project-colosseum.html">Process analysis: Colosseum Chaos</a>
           <a class="btn btn--ghost" href="project-cinnamunch.html">Process analysis: CinnaMunch</a>
+          <a class="btn btn--ghost" href="citations.html">Citations</a>
         </div>
       </section>
 
       <section class="section wrap" aria-labelledby="credits-title">
         <h2 class="ruler" id="credits-title">Credits</h2>
-        <p>Fonts: <a href="https://github.com/IBM/plex">IBM Plex Sans and IBM Plex Mono</a> by IBM, licensed under the SIL Open Font License 1.1 and served here from the <a href="https://fontsource.org">Fontsource</a> packages. Colour contrast ratios were calculated with the WCAG 2 formula. All screenshots and diagrams are my own work. Full references are on the <a href="citations.html">citations page</a>.</p>
+        <p>Fonts: <a href="https://github.com/IBM/plex">IBM Plex Sans and IBM Plex Mono</a> by IBM, licensed under the SIL Open Font License 1.1 and served here from the <a href="https://fontsource.org">Fontsource</a> packages. Colour contrast ratios were calculated with the WCAG 2 formula. Screenshots, diagrams and team project material are credited on the citations page. Full references are on the <a href="citations.html">citations page</a>.</p>
       </section>
     </main>
     <footer class="site-footer">
       <div class="wrap">
         <p>Kizito Anozie · Game design and public health</p>
+        <nav aria-label="Footer">
+          <ul class="nav-list">
+            <li><a href="styleguide.html" aria-current="page">Style guide</a></li>
+            <li><a href="citations.html">Citations</a></li>
+            <li><a href="https://github.com/WinceZocket/IAT339_P03_Portfolio">GitHub repo</a></li>
+          </ul>
+        </nav>
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>

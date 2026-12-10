@@ -769,6 +769,20 @@ figcaption {
 }
 
 
+/* Process analysis: a figure that a link points to is outlined so the reader can see which one the text means */
+figure:target .figure-frame {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+
+figcaption strong { color: var(--ink); }
+
+.steps a[href^="#fig-"] {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+
 /* 6. RESPONSIVE -------------------------------------------------------- */
 
 /*
@@ -783,6 +797,15 @@ figcaption {
   .hero { padding-block: var(--s6) var(--s5); }
   .door, .bio { padding: var(--s4); }
   .steps > li { grid-template-columns: 1fr; gap: var(--s1); }
+
+  /* Bigger tap targets on phones (at least 44px tall) */
+  .brand,
+  .nav-list a,
+  .card__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
   .meta div { border-right: 0; border-bottom: 1px solid var(--line); }
   .meta div:last-child { border-bottom: 0; }
 }
