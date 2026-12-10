@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education and physical activity | Process analysis | Kizito Anozie</title>
+    <meta name="description" content="Process analysis of a group epidemiology report on education and physical activity among Canadian young adults.">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body class="theme-health">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html">Kizito Anozie</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="index.html#work" aria-current="true">Work</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+
+      <section class="page-title wrap" aria-labelledby="page-title">
+        <p class="eyebrow">Public health and data · Process analysis</p>
+        <h1 id="page-title">Education and physical activity: when an early pattern disappears</h1>
+        <p class="lede">A group epidemiology report using national survey data, from research question to adjusted models.</p>
+        <dl class="meta">
+          <div><dt>Course</dt><dd>HSCI 410</dd></div>
+          <div><dt>My role</dt><dd>Exploratory figure, Results section</dd></div>
+          <div><dt>Team</dt><dd>Group of five</dd></div>
+          <div><dt>Stage</dt><dd>Final report written, spring 2026</dd></div>
+        </dl>
+      </section>
+
+      <section class="section wrap" aria-labelledby="summary-title">
+        <h2 class="ruler" id="summary-title">Summary</h2>
+        <div class="analysis">
+          <p>Educational Attainment and Physical Activity Among Canadian Young Adults is a group epidemiology report for HSCI 410, written by a team of five in spring 2026. Using CCHS 2017–2018 data and logistic regression in R, we tested whether education is associated with meeting WHO physical activity guidelines at ages 18 to 24. I made the exploratory figure and wrote the Results section.</p>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="analysis-title">
+        <h2 class="ruler" id="analysis-title">Process analysis</h2>
+        <div class="analysis">
+        <ol class="steps">
+          <li>
+            <div>
+              <h3>Problem</h3>
+              <p>Our assignment was to write a publication-style epidemiology report from Canadian Community Health Survey (CCHS) data. We asked: is educational attainment associated with meeting WHO physical activity guidelines among Canadians aged 18 to 24? We chose that age group because many people are finishing school and forming long-term health habits.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Direction</h3>
+              <p>In our first meeting, we chose the exposure and outcome from the survey’s data dictionary and split the interim report. I took the exploratory figure and its write-up, and later the Results section of the final report.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Challenge: missing data</h3>
+              <p>The survey sample had 7,031 respondents, but many had missing or invalid answers for physical activity, education, sex or income. After excluding them, our final sample was 4,486.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Challenge: a result that changed</h3>
+              <p>My interim chart suggested a modest gradient: respondents with less than secondary education were less likely to meet the guidelines (<a href="#fig-1">Fig. 1</a>). In the final models, adjusted for sex and income, education was not significantly associated with meeting them (OR 1.04 and 1.01, <a href="#fig-2">Fig. 2</a>). I wrote the Results section to report the weaker finding, not the earlier pattern.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Challenge: other factors</h3>
+              <p>Other factors stood out instead. Females had lower odds of meeting the guidelines (OR 0.59), the highest income group had higher odds (OR 2.09, <a href="#fig-3">Fig. 3</a>), and unemployed respondents had lower odds (OR 0.60).</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Outcome</h3>
+              <p>We concluded that sex, income and employment may shape physical activity in this age group more than education, so public health strategies should look beyond education alone. I learned that an early pattern can disappear after adjustment, so the first chart is where an analysis starts, not where it ends.</p>
+            </div>
+          </li>
+        </ol>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-labelledby="artifacts-title">
+        <h2 class="ruler" id="artifacts-title">Artifacts</h2>
+        <div class="stack">
+          <figure id="fig-1">
+            <div class="figure-frame"><a href="img/health-interim-chart.png"><img src="img/health-interim-chart.png" width="800" height="600" alt="Bar chart titled Proportion Meeting WHO Guidelines by Education. Three dark blue bars: less than high school about 44 percent, secondary graduate about 51 percent, post-secondary about 52 percent."></a></div>
+            <figcaption><strong>Fig. 1:</strong> My interim exploratory chart, made before respondents with missing or invalid data were excluded. <a href="img/health-interim-chart.png">View full size</a></figcaption>
+          </figure>
+          <figure id="fig-2">
+            <div class="figure-frame"><a href="img/health-education-chart.png"><img src="img/health-education-chart.png" width="1000" height="800" alt="Bar chart of the proportion meeting WHO physical activity guidelines by educational attainment. Post-secondary, secondary and less than secondary bars are all about 73 to 74 percent."></a></div>
+            <figcaption><strong>Fig. 2:</strong> Final chart: the proportion meeting guidelines is nearly the same at every education level. <a href="img/health-education-chart.png">View full size</a></figcaption>
+          </figure>
+          <figure id="fig-3">
+            <div class="figure-frame"><a href="img/health-income-chart.png"><img src="img/health-income-chart.png" width="1000" height="800" alt="Bar chart of the proportion meeting WHO physical activity guidelines by income level. Bars rise from about 73 percent for under 20 thousand dollars to about 76 percent for 60 to 79 thousand, then jump to about 86 percent for 80 thousand and over."></a></div>
+            <figcaption><strong>Fig. 3:</strong> Final chart: the highest income group stands out. <a href="img/health-income-chart.png">View full size</a></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section wrap" aria-label="Next project">
+        <div class="btn-row">
+          <a class="btn btn--ghost" href="project-cinnamunch.html">Previous: CinnaMunch</a>
+          <a class="btn" href="project-liver.html">Next: Liver Canada campaign</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Kizito Anozie · Game design and public health</p>
+        <nav aria-label="Footer">
+          <ul class="nav-list">
+            <li><a href="styleguide.html">Style guide</a></li>
+            <li><a href="citations.html">Citations</a></li>
+            <li><a href="https://github.com/WinceZocket/IAT339_P03_Portfolio">GitHub repo</a></li>
+          </ul>
+        </nav>
+        <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
+      </div>
+    </footer>
+    <script src="js/nav.js" defer></script>
+  </body>
+</html>

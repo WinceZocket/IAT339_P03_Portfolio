@@ -7,13 +7,18 @@
     <meta name="description" content="Visual ethos and style guide for the portfolio of Kizito Anozie.">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="">
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href="index.html">Kizito Anozie</a>
-        <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
           <ul class="nav-list">
             <li><a href="index.html#work">Work</a></li>
             <li><a href="about.html">About</a></li>
@@ -292,6 +297,10 @@
         </ul>
         <p class="mono" style="margin-top: var(--s2);">.cite-list</p>
 
+        <h3 style="margin-top: var(--s5);">Mobile menu</h3>
+        <p>On screens narrower than 40em the header links collapse behind a Menu button, so the page title and content get the space. The button shows three bars and turns into an X when open. Without JavaScript the links simply stay visible.</p>
+        <p class="mono" style="margin-top: var(--s2);">.nav-toggle, .nav-toggle__bars, .site-header.is-open</p>
+
         <h3 style="margin-top: var(--s5);">Footer navigation</h3>
         <p>The header holds the main sections (Work and About). The footer holds the reference links: Style guide, Citations and the GitHub repository. These use the same uppercase mono links as the header, with the current page marked by <code>aria-current</code>.</p>
 
@@ -318,6 +327,8 @@
           <a class="btn btn--ghost" href="project-bibble.html">Process analysis: Bibble’s Great Escape</a>
           <a class="btn btn--ghost" href="project-colosseum.html">Process analysis: Colosseum Chaos</a>
           <a class="btn btn--ghost" href="project-cinnamunch.html">Process analysis: CinnaMunch</a>
+          <a class="btn btn--ghost" href="project-health.html">Process analysis: Education and physical activity</a>
+          <a class="btn btn--ghost" href="project-liver.html">Process analysis: Liver Canada campaign</a>
           <a class="btn btn--ghost" href="citations.html">Citations</a>
         </div>
       </section>
@@ -340,5 +351,6 @@
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>
+    <script src="js/nav.js" defer></script>
   </body>
 </html>

@@ -769,6 +769,60 @@ figcaption {
 }
 
 
+/* Mobile menu button. Hidden unless JavaScript is running and the screen is narrow.
+   Pattern: disclosure navigation, W3C WAI-ARIA Authoring Practices. Written by me. */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: var(--s2);
+  min-height: 44px;
+  padding: 0 var(--s3);
+  border: 1px solid var(--ink);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.nav-toggle:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Three bars, drawn with one element and two pseudo-elements */
+.nav-toggle__bars,
+.nav-toggle__bars::before,
+.nav-toggle__bars::after {
+  display: block;
+  width: 1.125rem;
+  height: 2px;
+  background: currentColor;
+}
+
+.nav-toggle__bars {
+  position: relative;
+}
+
+.nav-toggle__bars::before,
+.nav-toggle__bars::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.nav-toggle__bars::before { top: -6px; }
+.nav-toggle__bars::after  { top: 6px; }
+
+/* Open: the middle bar disappears and the other two cross into an X */
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars { background: transparent; }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars::before { top: 0; transform: rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .nav-toggle__bars::after  { top: 0; transform: rotate(-45deg); }
+
+
 /* Process analysis: a figure that a link points to is outlined so the reader can see which one the text means */
 figure:target .figure-frame {
   outline: 3px solid var(--ink);
@@ -797,6 +851,31 @@ figcaption strong { color: var(--ink); }
   .hero { padding-block: var(--s6) var(--s5); }
   .door, .bio { padding: var(--s4); }
   .steps > li { grid-template-columns: 1fr; gap: var(--s1); }
+
+  /* Mobile menu: the links collapse behind a button when JavaScript is running */
+  .js .nav-toggle { display: inline-flex; }
+
+  .js .site-header nav {
+    display: none;
+    flex-basis: 100%;
+  }
+
+  .js .site-header.is-open nav { display: block; }
+
+  .js .site-header .nav-list {
+    flex-direction: column;
+    gap: 0;
+    border-top: 1px solid var(--ink);
+  }
+
+  .js .site-header .nav-list li + li { border-top: 1px solid var(--line); }
+
+  .js .site-header .nav-list a {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    align-items: center;
+  }
 
   /* Bigger tap targets on phones (at least 44px tall) */
   .brand,

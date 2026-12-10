@@ -7,13 +7,18 @@
     <meta name="description" content="Portfolio of Kizito Anozie: game design and development, public health and data.">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="">
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href="index.html">Kizito Anozie</a>
-        <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
           <ul class="nav-list">
             <li><a href="index.html#work">Work</a></li>
             <li><a href="about.html">About</a></li>
@@ -41,7 +46,7 @@
             <p class="eyebrow">Section 02</p>
             <h2>Public health and data</h2>
             <p>Health sciences with a data focus, and an open path toward veterinary medicine. Reading patterns in data to understand how systems change what people do.</p>
-            <div class="btn-row"><a class="btn btn--health" href="about.html#skills-title">See my background</a></div>
+            <div class="btn-row"><a class="btn btn--health" href="project-health.html">See health work</a></div>
           </article>
         </div>
       </section>
@@ -67,6 +72,18 @@
             <p>A free-for-all fantasy board game for five, balanced through playtesting.</p>
             <a class="card__link" href="project-colosseum.html">Read the process</a>
           </article>
+          <article class="card">
+            <span class="tag tag--health">Public health</span>
+            <h3>Education and physical activity</h3>
+            <p>A survey-data analysis of young Canadians, from research question to adjusted models.</p>
+            <a class="card__link" href="project-health.html">Read the process</a>
+          </article>
+          <article class="card">
+            <span class="tag tag--health">Public health</span>
+            <h3>Liver Canada screening campaign</h3>
+            <p>A health communication campaign promoting early liver screening, and the start of a position with Liver Canada.</p>
+            <a class="card__link" href="project-liver.html">Read the process</a>
+          </article>
         </div>
       </section>
 
@@ -91,5 +108,6 @@
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>
+    <script src="js/nav.js" defer></script>
   </body>
 </html>

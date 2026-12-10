@@ -7,13 +7,18 @@
     <meta name="description" content="Process analysis of Bibble's Great Escape, a runner redesign of Ant Lion.">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="theme-game">
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href="index.html">Kizito Anozie</a>
-        <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
           <ul class="nav-list">
             <li><a href="index.html#work" aria-current="true">Work</a></li>
             <li><a href="about.html">About</a></li>
@@ -134,5 +139,6 @@
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>
+    <script src="js/nav.js" defer></script>
   </body>
 </html>

@@ -7,13 +7,18 @@
     <meta name="description" content="Process analysis of the CinnaMunch bakery website.">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="">
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href="index.html">Kizito Anozie</a>
-        <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
           <ul class="nav-list">
             <li><a href="index.html#work" aria-current="true">Work</a></li>
             <li><a href="about.html">About</a></li>
@@ -115,7 +120,7 @@
       <section class="section wrap" aria-label="Next project">
         <div class="btn-row">
           <a class="btn btn--ghost" href="project-colosseum.html">Previous: Colosseum Chaos</a>
-          <a class="btn" href="index.html#work">All work</a>
+          <a class="btn" href="project-health.html">Next: Education and physical activity</a>
         </div>
       </section>
     </main>
@@ -132,5 +137,6 @@
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>
+    <script src="js/nav.js" defer></script>
   </body>
 </html>

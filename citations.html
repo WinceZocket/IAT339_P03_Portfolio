@@ -7,13 +7,18 @@
     <meta name="description" content="Citations for the fonts, code references, tools and images used in this portfolio.">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/main.css">
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body class="">
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <div class="wrap">
         <a class="brand" href="index.html">Kizito Anozie</a>
-        <nav aria-label="Main">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <nav id="site-nav" aria-label="Main">
           <ul class="nav-list">
             <li><a href="index.html#work">Work</a></li>
             <li><a href="about.html">About</a></li>
@@ -52,6 +57,7 @@
           <li>MDN Web Docs. (n.d.). <em>Using CSS counters</em>. <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_counter_styles/Using_CSS_counters">https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_counter_styles/Using_CSS_counters</a></li>
           <li>MDN Web Docs. (n.d.). <em>Pseudo-classes and pseudo-elements</em>. <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Pseudo_classes_and_elements">https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Pseudo_classes_and_elements</a></li>
           <li>MDN Web Docs. (n.d.). <em>Specificity</em>. <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity">https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity</a></li>
+          <li>W3C Web Accessibility Initiative. (n.d.). <em>Disclosure pattern</em>. In <em>ARIA Authoring Practices Guide</em>. The pattern behind the mobile menu button; the code is my own. <a href="https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/">https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/</a></li>
           <li>MDN Web Docs. (n.d.). <em>Using media queries</em>. <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries">https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries</a></li>
           <li>CSS-Tricks. (n.d.). <em>A complete guide to flexbox</em>. <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">https://css-tricks.com/snippets/css/a-guide-to-flexbox/</a></li>
           <li>CSS-Tricks. (n.d.). <em>A complete guide to CSS grid</em>. <a href="https://css-tricks.com/snippets/css/complete-guide-grid/">https://css-tricks.com/snippets/css/complete-guide-grid/</a></li>
@@ -95,6 +101,9 @@
           <li>Screenshots of the CinnaMunch website (before and after): team project for IAT 339, repository at <a href="https://github.com/shwuuh04/IAT339-P02">github.com/shwuuh04/IAT339-P02</a>. Taken by me.</li>
           <li>Diagram of the Bibble’s Great Escape fail states: drawn by me for this portfolio.</li>
           <li>Bibble’s Great Escape storyboards (Fig. 1 and Fig. 4 on its page): made by our IAT 312 team. The level layout sketch (Fig. 3): drawn by me.</li>
+          <li>Charts (Fig. 1 to Fig. 3) and results on the Education and physical activity page: from our HSCI 410 group report, spring 2026, made in R. The interim chart (Fig. 1) was made by me. Data: Statistics Canada. (2017–2018). <em>Canadian Community Health Survey (CCHS), Public Use Microdata File</em>.</li>
+          <li>Slides on the Liver Canada campaign page (Fig. 1 to Fig. 3): from our HSCI 412 group presentation, spring 2026, made by my team. Program information: Canadian Liver Foundation (Liver Canada), <a href="https://liver.ca/">https://liver.ca/</a>. Slide icons and illustrations are stock graphics.</li>
+          <li>Weinstein, N. D., &amp; Sandman, P. M. (1992). A model of the precaution adoption process: Evidence from home radon testing. <em>Health Psychology, 11</em>(3), 170–180. The framework used on the Liver Canada campaign page.</li>
           <li>Colosseum Chaos images (monster cards, monster layout cards and turn flowchart) and playtesting notes: from our IAT 210 team’s “Board Game Preproduction Prototype” document, summer 2024. The monster cards and monster layout cards were made by me; the flowchart was made by a teammate.</li>
           <li>Bibble’s Great Escape and Ant Lion information: from our IAT 312 team game design document. Ant Lion is the original game that project redesigns.</li>
         </ul>
@@ -114,5 +123,6 @@
         <p>IAT 339 portfolio draft · Set in IBM Plex Font</p>
       </div>
     </footer>
+    <script src="js/nav.js" defer></script>
   </body>
 </html>
